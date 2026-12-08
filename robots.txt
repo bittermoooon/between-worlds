@@ -1,0 +1,3 @@
+# Between Worlds requests that search engines and AI crawlers skip this project.
+User-agent: *
+Disallow: /between-worlds/
